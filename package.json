@@ -1,0 +1,39 @@
+{
+  "name": "groovecatch",
+  "version": "0.1.0",
+  "description": "Open-source browser pocket jam companion and Web Audio drum & cajon accompanist that listens to your live playing, locks onto tempo, meter, and swing feel, and jams along in real time.",
+  "keywords": [
+    "web-audio",
+    "drum-machine",
+    "cajon",
+    "jam-companion",
+    "beat-detection",
+    "tempo-tracker",
+    "acoustic-guitar",
+    "live-accompaniment",
+    "rhythm",
+    "react",
+    "typescript"
+  ],
+  "author": "Prateek Gupta",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.5"
+  }
+}
