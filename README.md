@@ -1,5 +1,7 @@
 # GrooveCatch — Pocket Jam Companion
 
+**Live App:** [pra7eek.github.io/groovecatch](https://pra7eek.github.io/groovecatch/)
+
 An open-source, zero-dependency-audio **browser drum machine & cajón jam companion** built with React, TypeScript, and the Web Audio API.
 
 GrooveCatch listens to your live acoustic guitar, ukulele, or percussion via your microphone (or tap tempo), locks onto your **BPM**, **time signature** (`4/4` or `3/4`), and **swing feel**, and drops in with synthesized drums or cajón that dynamically follow your playing intensity.

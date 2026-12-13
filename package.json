@@ -17,6 +17,14 @@
   ],
   "author": "Prateek Gupta",
   "license": "MIT",
+  "homepage": "https://pra7eek.github.io/groovecatch/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pra7eek/groovecatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pra7eek/groovecatch/issues"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
